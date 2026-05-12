@@ -1,0 +1,52 @@
+.navigation-style {
+    font-style: Arial, Helvetica, sans-serif;
+}
+
+.contenedor-opciones {
+    display: flex;
+    gap: 20%;
+    background: #0000ff;
+    color: #fff;
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin: 10px 0px;
+    justify-content: center;
+}
+
+.contenedor-opciones a {
+    color: white;
+    text-decoration: none;
+}
+
+.contenedor-dos-columnas {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.columna-lateral {
+    flex: 0 0 320px;
+}
+
+.columna-principal {
+    flex: 1;
+}
+
+.recuadro-header {
+    border: 3px solid black;
+    padding: 16px;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.recuadro-seccion {
+    border: 3px solid black;
+    padding: 16px;
+    margin-bottom: 24px;
+}
+
+.recuadro-articulo {
+    border: 1px solid gray;
+    padding: 12px;
+    margin-bottom: 16px;
+}
